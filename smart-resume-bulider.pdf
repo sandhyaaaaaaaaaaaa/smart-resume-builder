@@ -1,0 +1,45 @@
+Smart Resume Builder with AI Suggestions — Project
+ Report
+
+ September 3rd, 2025
+
+ Introduction
+ 
+ This report summarizes the design and implementation of an interactive resume builder that leverages AI to
+ suggest improvements in content, structure, and phrasing. The application enables users to create, preview,
+ and export ATS friendly resumes with minimal friction.
+ Abstract
+ We built a web application using React.js and Tailwind CSS for the frontend, a Node.js/Express backend
+ integrated with MongoDB for storage, and OpenAI’s GPT 3.5 (free tier) for generating targeted suggestions.
+ The system provides real time feedback on clarity, impact, and keyword density, supports section based
+ editing, and exports polished PDFs with print optimized styles. The result is a fast, reliable, and
+ privacy aware resume creation workflow.
+ Tools Used
+ React.js: Component based UI with React Hook Form and context for state.
+ Tailwind CSS: Utility first styling and print classes for PDF friendly layouts.
+ Node.js & Express: REST API endpoints for suggestions, templates, and persistence.
+ MongoDB: Schema light storage for user profiles, resumes, and templates.
+ OpenAI GPT 3.5 (free tier): Suggestion engine for wording, achievements, and keywords.
+ PDF Export: Browser print styles and server side fallback for consistent output.
+ Steps Involved in Building the Project
+ 1 Requirements & UX: Defined resume sections (Header, Summary, Experience, Education, Skills,
+ Projects); wireframed forms and preview.
+ 2 Frontend: Built React forms with validation; live preview pane; section reordering; template selection.
+ 3 Backend: Implemented Express routes for save/load, AI suggestions, and template metadata; validated
+ payloads.
+ 4 AI Integration: Crafted safe prompts; rate limited free tier usage; surfaced actionable suggestions
+ (STAR style, metrics, keywords).
+ 5 PDF & Print: Added print CSS (A4, margins, page break rules); single click export; optional server render
+ for consistency.
+ 6 Data & Security: Stored only necessary fields; environment based API keys; CORS and input
+ sanitization.
+ 7 Testing & QA: Unit tests for formatters; manual cross browser checks; sample resumes for ATS parsing
+ sanity checks.
+ 8 Deployment: Deployed frontend (e.g., Vercel/Netlify) and backend (Render/railway); environment variables
+ and logging.
+ Conclusion
+ The Smart Resume Builder delivers a streamlined, AI assisted authoring experience with dependable PDF
+ export. By combining a modern React UI, a simple Node/Express API, and GPT powered guidance, the
+project meets the objective of creating an interactive resume generator with actionable suggestions and
+ production ready export. Future work includes multi language support, custom templates, and an
+ offline first mode
